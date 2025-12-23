@@ -1,0 +1,15 @@
+mode: local   # local 或 api
+model_type: BAAI/bge-large-zh-v1.5   # 使用完整的huggingface模型名称
+model_path: models/bge-large-zh-v1.5   # 使用本地模型路径
+api_url: http://127.0.0.1:8000/embedding
+
+# 质量检核器配置
+quality_checker:
+  # 阈值参数
+  keyword_threshold: 0.15      # 降低关键词覆盖率阈值，提高匹配度
+  semantic_threshold: 0.65     # 降低语义相似度阈值，提高匹配度
+  vague_threshold: 25         # 提高笼统描述阈值分母，减少误判
+  
+  # 评分权重
+  keyword_weight: 0.7         # 增加关键词匹配权重
+  semantic_weight: 0.3        # 降低语义相似度权重

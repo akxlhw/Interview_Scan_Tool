@@ -1,0 +1,37 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+
+# ===== Virtual Environment =====
+.venv/
+venv/
+
+# ===== Environment =====
+.env
+.env.*
+
+# ===== Logs =====
+logs/
+*.log
+
+# ===== Temp / Output =====
+tmp/
+temp/
+output/
+outputs/
+result/
+results/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== OS =====
+Thumbs.db
+.DS_Store
+
+# ===== Local LLM models (do not commit) =====
+models/bge-large-zh-v1.5/

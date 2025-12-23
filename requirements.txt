@@ -1,0 +1,15 @@
+pandas
+openpyxl
+xlsxwriter
+PyQt5
+scikit-learn
+pyyaml
+cryptography
+torch
+torchvision
+torchaudio
+huggingface-hub
+transformers
+sentence_transformers
+numpy
+textblob
